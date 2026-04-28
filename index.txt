@@ -1,0 +1,2 @@
+q: what is a class in java? a: A blueprint for creating objects.
+q: what is inheritance? A:A mechanism where one class acquires the properties of another.
